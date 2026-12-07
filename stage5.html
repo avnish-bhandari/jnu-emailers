@@ -16,12 +16,8 @@
                 padding: 16px 10px !important;
             }
 
-            .editorial-pad {
-                padding: 26px 20px !important;
-            }
-
-            .timeline-row {
-                padding: 20px 20px !important;
+            .section-pad {
+                padding: 26px 18px !important;
             }
 
             .stack-col {
@@ -30,15 +26,35 @@
                 max-width: 100% !important;
             }
 
-            .rail-col {
+            .stack-spacer {
+                display: block !important;
+                width: 100% !important;
+                height: 12px !important;
+            }
+
+            .stat-cell {
+                display: block !important;
+                width: 100% !important;
+                border-right: none !important;
+                border-bottom: 1px solid #e2e8f0 !important;
+                padding: 14px 12px !important;
+            }
+
+            .stat-cell-last {
+                display: block !important;
+                width: 100% !important;
+                padding: 14px 12px !important;
+            }
+
+            .cta-left {
                 display: block !important;
                 width: 100% !important;
                 padding-right: 0 !important;
-                padding-bottom: 8px !important;
+                padding-bottom: 20px !important;
             }
 
             .hero-greeting {
-                font-size: 26px !important;
+                font-size: 28px !important;
             }
         }
     </style>
@@ -50,7 +66,8 @@
     <!-- Preheader Text -->
     <div
         style="display: none; font-size: 1px; color: #e1e4e8; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;">
-        From first-year career readiness to top recruiters like Amazon, Deloitte, IBM, TCS &amp; Indian Defence Services.
+        From first-year career readiness to top recruiters like Amazon, Deloitte, IBM, TCS &amp; Indian Defence
+        Services.
     </div>
 
     <!-- Outer Wrapper Table -->
@@ -95,35 +112,40 @@
                         <td style="padding: 0; margin: 0; background-color: #07224f; line-height: 0; font-size: 0;">
                             <a href="https://www.jnujaipur.ac.in/" target="_blank"
                                 style="text-decoration: none; display: block;">
-                                <img src="https://digitalreach-projects.in/emailer-img/jnu/two-banner.jpeg"
+                                <img src="https://digitalreach-projects.in/emailer-img/jnu/stage5.jpeg"
                                     alt="Jaipur National University Training and Placement Cell" width="600"
                                     style="display: block; width: 100%; max-width: 600px; height: auto; border: 0; outline: none;">
                             </a>
                         </td>
                     </tr>
 
-                    <!-- ========================================================= -->
-                    <!-- BODY: SWISS EDITORIAL BRIEFING & ARCHITECTURAL TIMELINE   -->
-                    <!-- ========================================================= -->
-
-                    <!-- 1. SWISS LETTERHEAD INTRO (White Canvas + Architectural Rules) -->
+                    <!-- 1. INTRO & 3-STAT SUMMARY STRIP -->
                     <tr>
-                        <td class="editorial-pad"
-                            style="background-color: #ffffff; padding: 30px 32px 28px 32px; border-bottom: 3px solid #07224f;">
+                        <td class="section-pad"
+                            style="background-color: #ffffff; padding: 30px 28px 30px 28px; border-top: 6px solid #c51857;">
                             <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
                                 style="border-collapse: collapse;">
-                                <!-- Micro-Metadata Header -->
+                                <!-- Top Pill + Career Briefing -->
                                 <tr>
-                                    <td style="padding-bottom: 18px; border-bottom: 1px solid #e2e8f0;">
+                                    <td style="padding-bottom: 20px;">
                                         <table role="presentation" width="100%" border="0" cellspacing="0"
                                             cellpadding="0" style="border-collapse: collapse;">
                                             <tr>
-                                                <td align="left" valign="middle"
-                                                    style="font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; color: #c51857;">
-                                                    Training &amp; Placement Cell
+                                                <td align="left" valign="middle">
+                                                    <table role="presentation" border="0" cellspacing="0"
+                                                        cellpadding="0" style="border-collapse: separate;">
+                                                        <tr>
+                                                            <td>
+                                                                <span
+                                                                    style="font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #c51857;">
+                                                                    Training &amp; Placement Cell
+                                                                </span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                                 <td align="right" valign="middle"
-                                                    style="font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: #64748b;">
+                                                    style="font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #64748b;">
                                                     Career Briefing
                                                 </td>
                                             </tr>
@@ -133,286 +155,705 @@
 
                                 <!-- Greeting -->
                                 <tr>
-                                    <td style="padding-top: 22px; padding-bottom: 16px;">
+                                    <td style="padding-bottom: 12px;">
                                         <h1 class="hero-greeting"
-                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 30px; line-height: 1.15; font-weight: 600; color: #07224f; letter-spacing: -0.6px;">
-                                            Dear {{First_Name}},
+                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 32px; line-height: 1.15; font-weight: 500; color: #07224f; letter-spacing: -0.5px;">
+                                            Dear {First_Name},
                                         </h1>
                                     </td>
                                 </tr>
 
-                                <!-- Left-Bordered Editorial Statement -->
+                                <!-- Subhead with Accent Underline -->
                                 <tr>
-                                    <td style="border-left: 3px solid #c51857; padding-left: 16px;">
+                                    <td style="padding-bottom: 14px;">
                                         <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 15px; line-height: 1.7; color: #334155; font-weight: 400;">
-                                            A good degree should lead to a good career. At
-                                            <strong style="color: #07224f; font-weight: 600;">Jaipur National
+                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 17px; line-height: 1.4; font-weight: 600; color: #07224f;">
+                                            A good degree should lead to
+                                            <span
+                                                style="color: #c51857; border-bottom: 2px solid #f3a6c2; padding-bottom: 2px;">a
+                                                good career.</span>
+                                        </p>
+                                    </td>
+                                </tr>
+
+                                <!-- Intro Copy -->
+                                <tr>
+                                    <td style="padding-bottom: 24px;">
+                                        <p
+                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.7; color: #475569; font-weight: 400;">
+                                            At <strong style="color: #07224f; font-weight: 600;">Jaipur National
                                                 University</strong>, our Training &amp; Placement Cell works with you
                                             from your first year to make you job-ready.
                                         </p>
                                     </td>
                                 </tr>
-                            </table>
-                        </td>
-                    </tr>
 
-                    <!-- 2. FULL-BLEED DARK RECRUITER MATRIX ("Our key recruiters include:") -->
-                    <tr>
-                        <td class="editorial-pad" style="background-color: #051736; padding: 30px 32px 28px 32px;">
-                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
-                                style="border-collapse: collapse;">
-                                <!-- Section Title -->
+                                <!-- 3-Column Stat Strip -->
                                 <tr>
-                                    <td style="padding-bottom: 20px; border-bottom: 1px solid #16305c;">
-                                        <p
-                                            style="margin: 0 0 6px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; color: #f5c451;">
-                                            Industry Trust &amp; Hiring Partners
-                                        </p>
-                                        <h2
-                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; line-height: 1.25; font-weight: 600; color: #ffffff; letter-spacing: -0.3px;">
-                                            Our key recruiters include:
-                                        </h2>
-                                    </td>
-                                </tr>
-
-                                <!-- Sector Group A: Tech, Cloud & Consulting -->
-                                <tr>
-                                    <td style="padding: 18px 0; border-bottom: 1px solid #16305c;">
-                                        <p
-                                            style="margin: 0 0 8px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #f5c451;">
-                                            Technology, Cloud &amp; Consulting
-                                        </p>
-                                        <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 13px; line-height: 1.85; color: #e2e8f0; font-weight: 500;">
-                                            Amazon &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Deloitte &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            EY &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            IBM &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Infosys &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Wipro &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Capgemini &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Tech Mahindra &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            TCS &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            SAP &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Intel &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Dell &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            HP &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            PayPal &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Concentrix &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            NIIT Technologies &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Infostretch &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Fexle
-                                        </p>
-                                    </td>
-                                </tr>
-
-                                <!-- Sector Group B: Finance, Engineering & Enterprise -->
-                                <tr>
-                                    <td style="padding: 18px 0; border-bottom: 1px solid #16305c;">
-                                        <p
-                                            style="margin: 0 0 8px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #f5c451;">
-                                            Banking, Engineering &amp; Enterprise
-                                        </p>
-                                        <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 13px; line-height: 1.85; color: #e2e8f0; font-weight: 500;">
-                                            HDFC Bank &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Godrej Capital &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            D.E. Shaw &amp; Co &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Hitachi &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Bosch &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            LG Electronics &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Texas Instruments &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            GE &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Ashok Leyland &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Blueberry Group &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Continuum &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Linkruit
-                                        </p>
-                                    </td>
-                                </tr>
-
-                                <!-- Sector Group C: Healthcare, Retail, Hospitality & Defence -->
-                                <tr>
-                                    <td style="padding-top: 18px;">
-                                        <p
-                                            style="margin: 0 0 8px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #f5c451;">
-                                            Pharma, Retail, Hospitality &amp; Defence
-                                        </p>
-                                        <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 13px; line-height: 1.85; color: #e2e8f0; font-weight: 500;">
-                                            Pfizer &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Dr. Reddy's &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Medtronic &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Decathlon &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Uniqlo &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            ITC Hotels &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Hyatt Regency &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Indian Army &nbsp;<span style="color: #c51857;">/</span>&nbsp;
-                                            Indian Navy
-                                        </p>
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <!-- 3. SWISS LEFT-RAIL STEP TIMELINE ("How we prepare you") -->
-                    <tr>
-                        <td class="editorial-pad"
-                            style="background-color: #ffffff; padding: 28px 32px 18px 32px; border-top: 4px solid #c51857; border-bottom: 1px solid #e2e8f0;">
-                            <h2
-                                style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 22px; line-height: 1.25; font-weight: 600; color: #07224f; letter-spacing: -0.3px;">
-                                How we prepare you
-                            </h2>
-                        </td>
-                    </tr>
-
-                    <!-- Timeline Step 01 -->
-                    <tr>
-                        <td class="timeline-row"
-                            style="background-color: #ffffff; padding: 22px 32px; border-bottom: 1px solid #e2e8f0;">
-                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
-                                style="border-collapse: collapse;">
-                                <tr>
-                                    <td class="rail-col" width="96" align="left" valign="middle"
-                                        style="padding-right: 16px;">
-                                        <p
-                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #c51857;">
-                                            Step 01
-                                        </p>
-                                    </td>
-                                    <td class="stack-col" align="left" valign="middle">
-                                        <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #051736; font-weight: 500;">
-                                            Industry certifications with training partners
-                                            <strong style="color: #07224f; font-weight: 600;">Infosys Springboard and
-                                                IBM SkillsBuild</strong>
-                                        </p>
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <!-- Timeline Step 02 (Alternating Subtle Slate Band) -->
-                    <tr>
-                        <td class="timeline-row"
-                            style="background-color: #f8fafc; padding: 22px 32px; border-bottom: 1px solid #e2e8f0;">
-                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
-                                style="border-collapse: collapse;">
-                                <tr>
-                                    <td class="rail-col" width="96" align="left" valign="middle"
-                                        style="padding-right: 16px;">
-                                        <p
-                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #c51857;">
-                                            Step 02
-                                        </p>
-                                    </td>
-                                    <td class="stack-col" align="left" valign="middle">
-                                        <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #051736; font-weight: 500;">
-                                            Aptitude, communication and interview preparation
-                                        </p>
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <!-- Timeline Step 03 -->
-                    <tr>
-                        <td class="timeline-row"
-                            style="background-color: #ffffff; padding: 22px 32px; border-bottom: 1px solid #e2e8f0;">
-                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
-                                style="border-collapse: collapse;">
-                                <tr>
-                                    <td class="rail-col" width="96" align="left" valign="middle"
-                                        style="padding-right: 16px;">
-                                        <p
-                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #c51857;">
-                                            Step 03
-                                        </p>
-                                    </td>
-                                    <td class="stack-col" align="left" valign="middle">
-                                        <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #051736; font-weight: 500;">
-                                            Internships and live projects with industry partners
-                                        </p>
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <!-- Timeline Step 04 (Alternating Subtle Slate Band) -->
-                    <tr>
-                        <td class="timeline-row"
-                            style="background-color: #f8fafc; padding: 22px 32px; border-bottom: 2px solid #07224f;">
-                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
-                                style="border-collapse: collapse;">
-                                <tr>
-                                    <td class="rail-col" width="96" align="left" valign="middle"
-                                        style="padding-right: 16px;">
-                                        <p
-                                            style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #c51857;">
-                                            Step 04
-                                        </p>
-                                    </td>
-                                    <td class="stack-col" align="left" valign="middle">
-                                        <p
-                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #051736; font-weight: 500;">
-                                            Campus recruitment drives across sectors:
-                                            <strong style="color: #07224f; font-weight: 600;">IT, consulting, banking
-                                                &amp; finance, pharma &amp; healthcare, hospitality, manufacturing and
-                                                defence</strong>
-                                        </p>
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-
-                    <!-- 4. ARCHITECTURAL CTA BAND (2-Column Copy + Visual Split) -->
-                    <tr>
-                        <td class="editorial-pad" style="background-color: #ffffff; padding: 30px 32px 34px 32px;">
-                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
-                                style="border-collapse: collapse;">
-                                <tr>
-                                    <!-- Left Copy + CTA -->
-                                    <td class="stack-col" width="58%" align="left" valign="middle"
-                                        style="padding-right: 20px; padding-bottom: 16px;">
-                                        <p
-                                            style="margin: 0 0 18px 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.65; color: #334155; font-weight: 400;">
-                                            Your counsellor can share the
-                                            <strong style="color: #07224f; font-weight: 600;">placement record for the
-                                                programme you are interested in</strong>.
-                                        </p>
-                                        <table role="presentation" border="0" cellspacing="0" cellpadding="0"
-                                            style="border-collapse: collapse;">
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0"
+                                            style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; border-collapse: separate;">
                                             <tr>
-                                                <td align="center"
-                                                    style="background-color: #c51857; border-radius: 4px;">
-                                                    <a href="https://www.jnujaipur.ac.in/" target="_blank"
-                                                        style="display: inline-block; padding: 14px 24px; font-family: 'Archivo', Arial, sans-serif; font-size: 12px; font-weight: 600; color: #ffffff; text-decoration: none; letter-spacing: 0.9px; text-transform: uppercase;">
-                                                        Start Your Career Journey &rarr;
-                                                    </a>
+                                                <!-- Stat 1 -->
+                                                <td class="stat-cell" width="33%" align="center" valign="middle"
+                                                    style="padding: 16px 10px; border-right: 1px solid #e2e8f0;">
+                                                    <table role="presentation" border="0" cellspacing="0"
+                                                        cellpadding="0" align="center"
+                                                        style="margin: 0 auto 8px auto; border-collapse: collapse;">
+                                                        <tr>
+                                                            <td
+                                                                style="width: 22px; height: 3px; background-color: #c51857; border-radius: 2px; font-size: 0; line-height: 0;">
+                                                                &nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                    <p
+                                                        style="margin: 0 0 3px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 18px; line-height: 1.2; font-weight: 600; color: #07224f;">
+                                                        Year 1
+                                                    </p>
+                                                    <p
+                                                        style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; line-height: 1.2; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #64748b;">
+                                                        Prep Begins
+                                                    </p>
+                                                </td>
+
+                                                <!-- Stat 2 -->
+                                                <td class="stat-cell" width="34%" align="center" valign="middle"
+                                                    style="padding: 16px 10px; border-right: 1px solid #e2e8f0;">
+                                                    <table role="presentation" border="0" cellspacing="0"
+                                                        cellpadding="0" align="center"
+                                                        style="margin: 0 auto 8px auto; border-collapse: collapse;">
+                                                        <tr>
+                                                            <td
+                                                                style="width: 22px; height: 3px; background-color: #eab308; border-radius: 2px; font-size: 0; line-height: 0;">
+                                                                &nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                    <p
+                                                        style="margin: 0 0 3px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 18px; line-height: 1.2; font-weight: 600; color: #07224f;">
+                                                        4 Steps
+                                                    </p>
+                                                    <p
+                                                        style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; line-height: 1.2; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #64748b;">
+                                                        Readiness Track
+                                                    </p>
+                                                </td>
+
+                                                <!-- Stat 3 -->
+                                                <td class="stat-cell-last" width="33%" align="center" valign="middle"
+                                                    style="padding: 16px 10px;">
+                                                    <table role="presentation" border="0" cellspacing="0"
+                                                        cellpadding="0" align="center"
+                                                        style="margin: 0 auto 8px auto; border-collapse: collapse;">
+                                                        <tr>
+                                                            <td
+                                                                style="width: 22px; height: 3px; background-color: #1d4ed8; border-radius: 2px; font-size: 0; line-height: 0;">
+                                                                &nbsp;</td>
+                                                        </tr>
+                                                    </table>
+                                                    <p
+                                                        style="margin: 0 0 3px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 18px; line-height: 1.2; font-weight: 600; color: #07224f;">
+                                                        7 Sectors
+                                                    </p>
+                                                    <p
+                                                        style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; line-height: 1.2; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #64748b;">
+                                                        Hiring Drives
+                                                    </p>
                                                 </td>
                                             </tr>
                                         </table>
                                     </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
 
-                                    <!-- Right Sharp Framed Image -->
-                                    <td class="stack-col" width="42%" align="center" valign="middle">
-                                        <!-- REPLACE src WITH YOUR PLACEMENT RECORD / CAMPUS IMAGE URL (Recommended width: 225px) -->
+                    <!-- 2. DARK NAVY RECRUITER CHIP WALL -->
+                    <tr>
+                        <td class="section-pad" style="background-color: #051736; padding: 30px 28px 26px 28px;">
+                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
+                                style="border-collapse: collapse;">
+                                <!-- Header Row -->
+                                <tr>
+                                    <td style="padding-bottom: 20px;">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0" style="border-collapse: collapse;">
+                                            <tr>
+                                                <td class="stack-col" align="left" valign="bottom"
+                                                    style="padding-bottom: 6px;">
+                                                    <p
+                                                        style="margin: 0 0 5px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #f5c451;">
+                                                        Industry Trust &amp; Hiring Partners
+                                                    </p>
+                                                    <h2
+                                                        style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 26px; line-height: 1.2; font-weight: 600; color: #ffffff; letter-spacing: -0.3px;">
+                                                        Our key recruiters include:
+                                                    </h2>
+                                                </td>
+                                                <td class="stack-col" align="right" valign="bottom"
+                                                    style="padding-bottom: 6px;">
+                                                    <table role="presentation" border="0" cellspacing="0"
+                                                        cellpadding="0" style="border-collapse: separate;">
+                                                        <tr>
+                                                            <td>
+                                                                <span
+                                                                    style="font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #f5c451; white-space: nowrap;">
+                                                                    39 Featured Brands
+                                                                </span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- Sector Box 1: Technology, Cloud & Consulting (18) -->
+                                <tr>
+                                    <td style="padding-bottom: 20px;">
                                         <table role="presentation" width="100%" border="0" cellspacing="0"
                                             cellpadding="0"
-                                            style="border-collapse: collapse; border: 2px solid #07224f;">
+                                            style="background-color: #0a1f47; border: 1px solid #1e3a6e;border-radius: 12px; box-shadow: 0 1px 6px 0px #f5c451; border-collapse: separate;">
                                             <tr>
-                                                <td style="padding: 0; line-height: 0; font-size: 0;">
-                                                    <img src="https://digitalreach-projects.in/emailer-img/jnu/two-banner.jpeg"
-                                                        alt="Jaipur National University Career Outcomes" width="225"
-                                                        style="display: block; width: 100%; max-width: 100%; height: auto; border: 0; outline: none;">
+                                                <td style="padding: 16px 16px 12px 16px;">
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0"
+                                                        style="border-collapse: collapse; margin-bottom: 10px;">
+                                                        <tr>
+                                                            <td align="left"
+                                                                style="font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.3px; text-transform: uppercase; color: #f5c451;">
+                                                                Technology, Cloud &amp; Consulting
+                                                            </td>
+                                                            <td align="right"
+                                                                style="font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; color: #94a3b8;">
+                                                                18
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <div style="font-size: 0; line-height: 0;">
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Amazon</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Deloitte</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">EY</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">IBM</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Infosys</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Wipro</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Capgemini</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Tech
+                                                            Mahindra</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">TCS</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">SAP</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Intel</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Dell</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">HP</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">PayPal</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Concentrix</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">NIIT
+                                                            Technologies</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Infostretch</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Fexle</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- Sector Box 2: Banking, Engineering & Enterprise (12) -->
+                                <tr>
+                                    <td style="padding-bottom: 20px;">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0"
+                                            style="background-color: #0a1f47; border: 1px solid #1e3a6e; box-shadow: 0 1px 6px 0px #f472b6; border-radius: 12px; border-collapse: separate;">
+                                            <tr>
+                                                <td style="padding: 16px 16px 12px 16px;">
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0"
+                                                        style="border-collapse: collapse; margin-bottom: 10px;">
+                                                        <tr>
+                                                            <td align="left"
+                                                                style="font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.3px; text-transform: uppercase; color: #f472b6;">
+                                                                Banking, Engineering &amp; Enterprise
+                                                            </td>
+                                                            <td align="right"
+                                                                style="font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; color: #94a3b8;">
+                                                                12
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <div style="font-size: 0; line-height: 0;">
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">HDFC
+                                                            Bank</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Godrej
+                                                            Capital</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">D.E.
+                                                            Shaw &amp; Co</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Hitachi</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Bosch</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">LG
+                                                            Electronics</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Texas
+                                                            Instruments</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">GE</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Ashok
+                                                            Leyland</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Blueberry
+                                                            Group</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Continuum</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Linkruit</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- Sector Box 3: Pharma, Retail, Hospitality & Defence (09) -->
+                                <tr>
+                                    <td style="padding-bottom: 22px;">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0"
+                                            style="background-color: #0a1f47; border: 1px solid #1e3a6e; box-shadow: 0px 1px 6px #38bdf8; border-radius: 12px; border-collapse: separate;">
+                                            <tr>
+                                                <td style="padding: 16px 16px 12px 16px;">
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0"
+                                                        style="border-collapse: collapse; margin-bottom: 10px;">
+                                                        <tr>
+                                                            <td align="left"
+                                                                style="font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.3px; text-transform: uppercase; color: #7dd3fc;">
+                                                                Pharma, Retail, Hospitality &amp; Defence
+                                                            </td>
+                                                            <td align="right"
+                                                                style="font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; color: #94a3b8;">
+                                                                09
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <div style="font-size: 0; line-height: 0;">
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Pfizer</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Dr.
+                                                            Reddy's</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Medtronic</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Decathlon</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Uniqlo</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">ITC
+                                                            Hotels</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #102a5c; border: 1px solid #244585; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #ffffff;">Hyatt
+                                                            Regency</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #122547; border: 1px solid #856b26; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #f5c451;">&#9733;
+                                                            Indian Army</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 5px 6px 0; padding: 6px 11px; background-color: #122547; border: 1px solid #856b26; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #f5c451;">&#9733;
+                                                            Indian Navy</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- Caption -->
+                                <tr>
+                                    <td align="center">
+                                        <p
+                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.5; color: #94a3b8; font-weight: 400;">
+                                            Trusted across global enterprises, consulting firms &amp; Indian Defence
+                                            Services
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- 3. CAREER READINESS ROADMAP ("How we prepare you") -->
+                    <tr>
+                        <td class="section-pad" style="background-color: #f8fafc; padding: 32px 28px 26px 28px;">
+                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
+                                style="border-collapse: collapse;">
+                                <!-- Centered Roadmap Header -->
+                                <tr>
+                                    <td align="center" style="padding-bottom: 22px;">
+                                        <table role="presentation" border="0" cellspacing="0" cellpadding="0"
+                                            align="center" style="margin: 0 auto 8px auto; border-collapse: collapse;">
+                                            <tr>
+                                                <td width="18" valign="middle">
+                                                    <div
+                                                        style="width: 18px; height: 7px; background-color: #c51857; font-size: 0; line-height: 0;">
+                                                        &nbsp;</div>
+                                                </td>
+                                                <td valign="middle"
+                                                    style="padding: 0 10px; font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #c51857;">
+                                                    Career Readiness Roadmap
+                                                </td>
+                                                <td width="18" valign="middle">
+                                                    <div
+                                                        style="width: 18px; height: 7px; background-color: #c51857; font-size: 0; line-height: 0;">
+                                                        &nbsp;</div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        <h2
+                                            style="margin: 0 0 6px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 24px; line-height: 1.2; font-weight: 600; color: #07224f; letter-spacing: -0.4px;">
+                                            How we prepare you
+                                        </h2>
+                                        <p
+                                            style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 13px; line-height: 1.5; color: #64748b; font-weight: 400;">
+                                            Structured preparation built right into your university journey.
+                                        </p>
+                                    </td>
+                                </tr>
+
+                                <!-- STEP 01 CARD -->
+                                <tr>
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0"
+                                            style="background-color: #ffffff; border: 1px solid #c51857; border-radius: 14px; border-collapse: separate; box-shadow: 0 4px 12px rgba(7, 34, 79, 0.05);">
+                                            <tr>
+                                                <td style="padding: 20px 20px 18px 20px;">
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0" style="border-collapse: collapse;">
+                                                        <tr>
+                                                            <td width="48" align="left" valign="top"
+                                                                style="padding-right: 14px;">
+                                                                <table role="presentation" border="0" cellspacing="0"
+                                                                    cellpadding="0"
+                                                                    style="background-color: #fdf2f6; border: 1px solid #f0d7e0; border-radius: 8px; border-collapse: separate;">
+                                                                    <tr>
+                                                                        <td width="38" height="38" align="center"
+                                                                            valign="middle"
+                                                                            style="width: 38px; height: 38px; font-family: 'Archivo', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #c51857;">
+                                                                            01
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td align="left" valign="top">
+                                                                <p
+                                                                    style="margin: 0 0 6px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #c51857;">
+                                                                    Step 01 &middot; Certifications
+                                                                </p>
+                                                                <p
+                                                                    style="margin: 0 0 12px 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.55; color: #051736; font-weight: 400;">
+                                                                    Industry certifications with training partners
+                                                                    <strong
+                                                                        style="color: #07224f; font-weight: 600;">Infosys
+                                                                        Springboard</strong> and <strong
+                                                                        style="color: #07224f; font-weight: 600;">IBM
+                                                                        SkillsBuild</strong>
+                                                                </p>
+                                                                <div style="font-size: 0; line-height: 0;">
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 6px 4px 0; padding: 5px 11px; background-color: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 600; color: #07224f;"><span
+                                                                            style="color: #c51857;">&#9670;</span>&nbsp;
+                                                                        Infosys Springboard</span>
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 6px 4px 0; padding: 5px 11px; background-color: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 600; color: #07224f;"><span
+                                                                            style="color: #1d4ed8;">&#9670;</span>&nbsp;
+                                                                        IBM SkillsBuild</span>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- Connector Triangle -->
+                                <tr>
+                                    <td align="center"
+                                        style="padding: 6px 0; font-size: 8px; line-height: 1; color: #94a3b8;">
+                                        &#9660;
+                                    </td>
+                                </tr>
+
+                                <!-- STEP 02 & STEP 03 (2-Column Split) -->
+                                <tr>
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0" style="border-collapse: separate;">
+                                            <tr>
+                                                <!-- Step 02 -->
+                                                <td class="stack-col" width="49%" align="left" valign="top"
+                                                    style="background-color: #ffffff; border: 1px solid #eab308; border-radius: 14px; padding: 18px 16px; box-shadow: 0 4px 12px rgba(7, 34, 79, 0.05);">
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0"
+                                                        style="border-collapse: collapse; margin-bottom: 12px;">
+                                                        <tr>
+                                                            <td width="44" align="left" valign="middle">
+                                                                <table role="presentation" border="0" cellspacing="0"
+                                                                    cellpadding="0"
+                                                                    style="background-color: #fefce8; border: 1px solid #fde68a; border-radius: 8px; border-collapse: separate;">
+                                                                    <tr>
+                                                                        <td width="34" height="34" align="center"
+                                                                            valign="middle"
+                                                                            style="width: 34px; height: 34px; font-family: 'Archivo', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #b45309;">
+                                                                            02
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td align="left" valign="middle">
+                                                                <p
+                                                                    style="margin: 0 0 2px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #b45309;">
+                                                                    Step 02
+                                                                </p>
+                                                                <p
+                                                                    style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #64748b;">
+                                                                    Core Readiness
+                                                                </p>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <p
+                                                        style="margin: 0 0 14px 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 13px; line-height: 1.55; color: #051736; font-weight: 500;">
+                                                        Aptitude, communication and interview preparation
+                                                    </p>
+                                                    <div style="font-size: 0; line-height: 0;">
+                                                        <span
+                                                            style="display: inline-block; margin: 0 4px 4px 0; padding: 4px 9px; background-color: #fefce8; border: 1px solid #fde68a; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 10px; line-height: 1.2; font-weight: 500; color: #92400e;">Aptitude</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 4px 4px 0; padding: 4px 9px; background-color: #fefce8; border: 1px solid #fde68a; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 10px; line-height: 1.2; font-weight: 500; color: #92400e;">Communication</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 4px 4px 0; padding: 4px 9px; background-color: #fefce8; border: 1px solid #fde68a; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 10px; line-height: 1.2; font-weight: 500; color: #92400e;">Interviews</span>
+                                                    </div>
+                                                </td>
+
+                                                <td class="stack-spacer" width="2%"
+                                                    style="width: 12px; font-size: 0; line-height: 0;">&nbsp;</td>
+
+                                                <!-- Step 03 -->
+                                                <td class="stack-col" width="49%" align="left" valign="top"
+                                                    style="background-color: #ffffff; border: 1px solid #1d4ed8; border-radius: 14px; padding: 18px 16px; box-shadow: 0 4px 12px rgba(7, 34, 79, 0.05);">
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0"
+                                                        style="border-collapse: collapse; margin-bottom: 12px;">
+                                                        <tr>
+                                                            <td width="44" align="left" valign="middle">
+                                                                <table role="presentation" border="0" cellspacing="0"
+                                                                    cellpadding="0"
+                                                                    style="background-color: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; border-collapse: separate;">
+                                                                    <tr>
+                                                                        <td width="34" height="34" align="center"
+                                                                            valign="middle"
+                                                                            style="width: 34px; height: 34px; font-family: 'Archivo', Arial, sans-serif; font-size: 13px; font-weight: 600; color: #1d4ed8;">
+                                                                            03
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td align="left" valign="middle">
+                                                                <p
+                                                                    style="margin: 0 0 2px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #1d4ed8;">
+                                                                    Step 03
+                                                                </p>
+                                                                <p
+                                                                    style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #64748b;">
+                                                                    Hands-On Exposure
+                                                                </p>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <p
+                                                        style="margin: 0 0 14px 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 13px; line-height: 1.55; color: #051736; font-weight: 500;">
+                                                        Internships and live projects with industry partners
+                                                    </p>
+                                                    <div style="font-size: 0; line-height: 0;">
+                                                        <span
+                                                            style="display: inline-block; margin: 0 4px 4px 0; padding: 4px 9px; background-color: #eff6ff; border: 1px solid #bfdbfe; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 10px; line-height: 1.2; font-weight: 500; color: #1e40af;">Internships</span>
+                                                        <span
+                                                            style="display: inline-block; margin: 0 4px 4px 0; padding: 4px 9px; background-color: #eff6ff; border: 1px solid #bfdbfe; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 10px; line-height: 1.2; font-weight: 500; color: #1e40af;">Live
+                                                            Projects</span>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <!-- Connector Triangle -->
+                                <tr>
+                                    <td align="center"
+                                        style="padding: 6px 0; font-size: 8px; line-height: 1; color: #94a3b8;">
+                                        &#9660;
+                                    </td>
+                                </tr>
+
+                                <!-- STEP 04 CARD -->
+                                <tr>
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0"
+                                            style="background-color: #f1f5f9; border: 1px dashed #07224f; border-radius: 14px; border-collapse: separate;">
+                                            <tr>
+                                                <td style="padding: 20px 20px 18px 20px;">
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0" style="border-collapse: collapse;">
+                                                        <tr>
+                                                            <td width="48" align="left" valign="top"
+                                                                style="padding-right: 14px;">
+                                                                <table role="presentation" border="0" cellspacing="0"
+                                                                    cellpadding="0"
+                                                                    style="background-color: #07224f; border-radius: 8px; border-collapse: separate;">
+                                                                    <tr>
+                                                                        <td width="38" height="38" align="center"
+                                                                            valign="middle"
+                                                                            style="width: 38px; height: 38px; font-family: 'Archivo', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #f5c451;">
+                                                                            04
+                                                                        </td>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                            <td align="left" valign="top">
+                                                                <p
+                                                                    style="margin: 0 0 6px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #07224f;">
+                                                                    Step 04 &middot; Campus Placements
+                                                                </p>
+                                                                <p
+                                                                    style="margin: 0 0 12px 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 14px; line-height: 1.5; color: #07224f; font-weight: 500;">
+                                                                    Campus recruitment drives across sectors:
+                                                                </p>
+                                                                <div style="font-size: 0; line-height: 0;">
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 5px 6px 0; padding: 5px 11px; background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #07224f;">IT</span>
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 5px 6px 0; padding: 5px 11px; background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #07224f;">Consulting</span>
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 5px 6px 0; padding: 5px 11px; background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #07224f;">Banking
+                                                                        &amp; Finance</span>
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 5px 6px 0; padding: 5px 11px; background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #07224f;">Pharma
+                                                                        &amp; Healthcare</span>
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 5px 6px 0; padding: 5px 11px; background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #07224f;">Hospitality</span>
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 5px 6px 0; padding: 5px 11px; background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #07224f;">Manufacturing</span>
+                                                                    <span
+                                                                        style="display: inline-block; margin: 0 5px 6px 0; padding: 5px 11px; background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 50px; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.2; font-weight: 500; color: #07224f;">Defence</span>
+                                                                </div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- 4. PROGRAMME INSIGHTS CTA CARD -->
+                    <tr>
+                        <td class="section-pad" style="background-color: #ffffff; padding: 24px 28px 34px 28px;">
+                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"
+                                style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; border-collapse: separate; box-shadow: 0 4px 16px rgba(7, 34, 79, 0.06);">
+                                <tr>
+                                    <td style="padding: 22px;">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0"
+                                            cellpadding="0" style="border-collapse: collapse;">
+                                            <tr>
+                                                <!-- Left Copy & CTA -->
+                                                <td class="cta-left" width="56%" align="left" valign="middle"
+                                                    style="padding-right: 20px;">
+                                                    <p
+                                                        style="margin: 0 0 8px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 1.3px; text-transform: uppercase; color: #c51857;">
+                                                        &bull;&nbsp; Programme Insights
+                                                    </p>
+                                                    <h3
+                                                        style="margin: 0 0 10px 0; font-family: 'Archivo', Arial, sans-serif; font-size: 20px; line-height: 1.2; font-weight: 600; color: #07224f; letter-spacing: -0.3px;">
+                                                        Want detailed placement records?
+                                                    </h3>
+                                                    <p
+                                                        style="margin: 0 0 18px 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 13px; line-height: 1.6; color: #475569; font-weight: 400;">
+                                                        Your counsellor can share the
+                                                        <strong style="color: #07224f; font-weight: 600;">placement
+                                                            record for the programme you are interested in</strong>.
+                                                    </p>
+                                                    <table role="presentation" border="0" cellspacing="0"
+                                                        cellpadding="0"
+                                                        style="border-collapse: collapse; margin-bottom: 12px;">
+                                                        <tr>
+                                                            <td align="center"
+                                                                style="background-color: #c51857; border-radius: 8px;">
+                                                                <a href="https://www.jnujaipur.ac.in/" target="_blank"
+                                                                    style="display: inline-block; padding: 13px 22px; font-family: 'Archivo', Arial, sans-serif; font-size: 11px; font-weight: 600; color: #ffffff; text-decoration: none; letter-spacing: 0.8px; text-transform: uppercase;">
+                                                                    Start Your Career Journey &rarr;
+                                                                </a>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                    <p
+                                                        style="margin: 0; font-family: 'Montserrat', Arial, sans-serif; font-size: 11px; line-height: 1.4; color: #64748b; font-weight: 400;">
+                                                        Personalised guidance &middot; jnujaipur.ac.in
+                                                    </p>
+                                                </td>
+
+                                                <!-- Right Image Card -->
+                                                <td class="stack-col" width="44%" align="center" valign="middle">
+                                                    <!-- REPLACE src WITH YOUR PLACEMENT STUDENTS PHOTO URL -->
+                                                    <table role="presentation" width="100%" border="0" cellspacing="0"
+                                                        cellpadding="0"
+                                                        style="border-collapse: separate; border-radius: 12px; overflow: hidden; background-color: #07224f;">
+                                                        <tr>
+                                                            <td style="padding: 0; line-height: 0; font-size: 0;">
+                                                                <img src="https://digitalreach-projects.in/emailer-img/jnu/two-banner.jpeg"
+                                                                    alt="JNU Career Outcomes" width="220"
+                                                                    style="display: block; width: 100%; max-width: 100%; height: auto; border: 0; outline: none;">
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td
+                                                                style="background-color: #07224f; padding: 10px 12px; text-align: center;">
+                                                                <p
+                                                                    style="margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #f5c451;">
+                                                                    JNU Career Outcomes
+                                                                </p>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
                                                 </td>
                                             </tr>
                                         </table>
@@ -484,8 +925,7 @@
                                         <a href="https://www.youtube.com/@jnujaipuruniversity" target="_blank"
                                             aria-label="YouTube" style="display: inline-block; line-height: 0;">
                                             <img src="https://www.jnujaipur.ac.in/public/frontend/assets/images/youtube.svg"
-                                                alt="YouTube" width="24" height="17"
-                                                style="display: block; border: 0;">
+                                                alt="YouTube" width="24" height="17" style="display: block; border: 0;">
                                         </a>
                                     </td>
                                 </tr>
